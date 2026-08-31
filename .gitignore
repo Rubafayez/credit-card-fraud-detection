@@ -1,0 +1,8 @@
+creditcard.csv
+*.csv
+!Generative_AI/example_outputs/*.csv
+.ipynb_checkpoints/
+__pycache__/
+api_config.py
+.env
+.DS_Store
